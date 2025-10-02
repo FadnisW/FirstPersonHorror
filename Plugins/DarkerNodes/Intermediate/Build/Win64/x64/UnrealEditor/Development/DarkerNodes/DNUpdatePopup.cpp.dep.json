@@ -1,0 +1,38 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\unreal_engine\\testproject\\plugins\\darkernodes\\source\\darkernodes\\private\\popup\\dnupdatepopup.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\unreal_engine\\testproject\\intermediate\\build\\win64\\x64\\testprojecteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\unreal_engine\\testproject\\plugins\\darkernodes\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\darkernodes\\definitions.darkernodes.h",
+            "c:\\unreal_engine\\testproject\\plugins\\darkernodes\\source\\darkernodes\\private\\popup\\dnupdatepopup.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\slate\\public\\framework\\text\\slatehyperlinkrun.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\slate\\public\\framework\\text\\ilayoutblock.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\slate\\public\\framework\\text\\irunrenderer.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\slate\\public\\framework\\text\\islaterun.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\editor\\editorstyle\\public\\editorstyleset.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\slate\\public\\widgets\\text\\srichtextblock.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\slate\\public\\framework\\text\\itextdecorator.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\slate\\public\\framework\\text\\textdecorators.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\slate\\public\\framework\\text\\slatewidgetrun.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\slate\\public\\framework\\text\\slatetextlayoutfactory.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\slate\\public\\framework\\text\\slatetextlayout.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\webbrowser\\public\\swebbrowser.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\webbrowser\\public\\swebbrowserview.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\slate\\public\\widgets\\sviewport.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\webbrowser\\public\\iwebbrowsersingleton.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\webbrowser\\public\\iwebbrowserresourceloader.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\projects\\public\\interfaces\\ipluginmanager.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\projects\\public\\plugindescriptor.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\projects\\public\\custombuildsteps.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\projects\\public\\localizationdescriptor.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\projects\\public\\moduledescriptor.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\projects\\public\\plugindisalloweddescriptor.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\projects\\public\\pluginreferencedescriptor.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\projects\\public\\versescope.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

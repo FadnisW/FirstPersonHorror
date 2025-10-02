@@ -1,0 +1,20 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\unreal_engine\\testproject\\plugins\\darkernodes\\source\\darkernodes\\private\\colorizer\\colorizerutils.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\unreal_engine\\testproject\\intermediate\\build\\win64\\x64\\testprojecteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\unreal_engine\\testproject\\plugins\\darkernodes\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\darkernodes\\definitions.darkernodes.h",
+            "c:\\unreal_engine\\testproject\\plugins\\darkernodes\\source\\darkernodes\\private\\colorizer.h",
+            "c:\\unreal_engine\\testproject\\plugins\\darkernodes\\source\\darkernodes\\public\\darkernodessettings.h",
+            "c:\\unreal_engine\\testproject\\plugins\\darkernodes\\intermediate\\build\\win64\\unrealeditor\\inc\\darkernodes\\uht\\darkernodessettings.generated.h",
+            "c:\\unreal_engine\\testproject\\plugins\\darkernodes\\source\\darkernodes\\private\\lib\\brushdatabase.h",
+            "c:\\unreal_engine\\ue_5.6\\engine\\source\\runtime\\slate\\public\\slatematerialbrush.h",
+            "c:\\unreal_engine\\testproject\\plugins\\darkernodes\\intermediate\\build\\win64\\unrealeditor\\inc\\darkernodes\\uht\\brushdatabase.generated.h",
+            "c:\\unreal_engine\\testproject\\plugins\\darkernodes\\source\\darkernodes\\private\\lib\\colorlib.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

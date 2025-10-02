@@ -1,0 +1,357 @@
+{
+	"name": "BP_HorrorCharacter",
+	"nodes": [
+		{
+			"title": "Event Request_Disable/EnableInputs\nFrom BPI Character",
+			"children": [
+				{
+					"pin": "then",
+					"title": "Branch",
+					"children": [
+						{
+							"pin": "then",
+							"title": "Disable Input\nTarget is Actor  : PlayerController is Get ControllerReference",
+							"children": []
+						},
+						{
+							"pin": "else",
+							"title": "Enable Input\nTarget is Actor  : PlayerController is Get ControllerReference",
+							"children": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"title": "Event BeginPlay",
+			"children": [
+				{
+					"pin": "then",
+					"title": "Branch",
+					"children": [
+						{
+							"pin": "then",
+							"title": "Start Cinematic (Introduction)\nTarget is BP Cinematic Manager  : self is Get CinematicManagerReference",
+							"children": []
+						},
+						{
+							"pin": "else",
+							"title": "Initialize Character\nTarget is BP Horror Character",
+							"children": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"title": "Initialize Character\nCustom Event",
+			"children": [
+				{
+					"pin": "then",
+					"title": "Foot Steps Timer\nTarget is BP Horror Character",
+					"children": [
+						{
+							"pin": "then",
+							"title": "Set Timer by Function Name",
+							"children": [
+								{
+									"pin": "then",
+									"title": "Create Dynamic Material Instance",
+									"children": [
+										{
+											"pin": "then",
+											"title": "Set CurrentMaterialBattery",
+											"children": [
+												{
+													"pin": "then",
+													"title": "Create WBP Game Widget  : OwningPlayer is Get ControllerReference, CharacterReference is Self-Reference",
+													"children": [
+														{
+															"pin": "then",
+															"title": "Set WBP_Game",
+															"children": [
+																{
+																	"pin": "then",
+																	"title": "Add to Viewport\nTarget is User Widget",
+																	"children": [
+																		{
+																			"pin": "then",
+																			"title": "Request Disable/ Enable Inputs\nTarget is BP Horror Character",
+																			"children": []
+																		}
+																	]
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"title": "Event On Landed",
+			"children": [
+				{
+					"pin": "then",
+					"title": "Play Sound at Location  : Location is Get Actor Location\nTarget is Actor",
+					"children": [
+						{
+							"pin": "then",
+							"title": "Set AfterFootStepsCD",
+							"children": [
+								{
+									"pin": "then",
+									"title": "Delay",
+									"children": [
+										{
+											"pin": "then",
+											"title": "Set AfterFootStepsCD",
+											"children": [
+												{
+													"pin": "then",
+													"title": "Stop Jumping\nTarget is Character",
+													"children": [
+														{
+															"pin": "then",
+															"title": "Land Camera Shake\nTarget is BP Horror Character",
+															"children": [
+																{
+																	"pin": "then",
+																	"title": "Reroute Node",
+																	"children": [
+																		{
+																			"pin": "OutputPin",
+																			"title": "Reroute Node",
+																			"children": [
+																				{
+																					"pin": "OutputPin",
+																					"title": "Do Once",
+																					"children": [
+																						{
+																							"pin": "Completed",
+																							"title": "Jump Camera Shake\nTarget is BP Horror Character",
+																							"children": [
+																								{
+																									"pin": "then",
+																									"title": "Jump\nTarget is Character",
+																									"children": [
+																										{
+																											"pin": "then",
+																											"title": "Find Removable Quest\nTarget is AC Inventory  : self is Get AC_Inventory",
+																											"children": []
+																										}
+																									]
+																								}
+																							]
+																						}
+																					]
+																				}
+																			]
+																		}
+																	]
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"title": "Foot Steps Timer\nCustom Event",
+			"children": [
+				{
+					"pin": "then",
+					"title": "Set Timer by Event",
+					"children": []
+				}
+			]
+		},
+		{
+			"title": "Foot Steps Check\nCustom Event",
+			"children": [
+				{
+					"pin": "then",
+					"title": "Branch  : Condition is float > float",
+					"children": [
+						{
+							"pin": "then",
+							"title": "Compare Float  : Input is Get MaxWalkSpeed",
+							"children": [
+								{
+									"pin": ">",
+									"title": "Set Play Rate\nTarget is Timeline Component  : self is Get Timeline Foot Step",
+									"children": [
+										{
+											"pin": "then",
+											"title": "Play\nTarget is Timeline Component  : self is Get Timeline Foot Step",
+											"children": []
+										}
+									]
+								},
+								{
+									"pin": "==",
+									"title": "Set Play Rate\nTarget is Timeline Component  : self is Get Timeline Foot Step",
+									"children": [
+										{
+											"pin": "then",
+											"title": "Play\nTarget is Timeline Component  : self is Get Timeline Foot Step",
+											"children": []
+										}
+									]
+								},
+								{
+									"pin": "<",
+									"title": "Set Play Rate\nTarget is Timeline Component  : self is Get Timeline Foot Step",
+									"children": [
+										{
+											"pin": "then",
+											"title": "Play\nTarget is Timeline Component  : self is Get Timeline Foot Step",
+											"children": []
+										}
+									]
+								}
+							]
+						},
+						{
+							"pin": "else",
+							"title": "Stop\nTarget is Timeline Component  : self is Get Timeline Foot Step",
+							"children": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"title": "Event Tick",
+			"children": [
+				{
+					"pin": "then",
+					"title": "Global Camera Shake\nTarget is BP Horror Character",
+					"children": []
+				}
+			]
+		},
+		{
+			"title": "Start Battery\nCustom Event",
+			"children": [
+				{
+					"pin": "then",
+					"title": "Set Timer by Event",
+					"children": [
+						{
+							"pin": "then",
+							"title": "Set TH_FlashlightBattery",
+							"children": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"title": "Flashlight Battery Manager\nCustom Event",
+			"children": [
+				{
+					"pin": "then",
+					"title": "Update Battery Color\nTarget is BP Horror Character",
+					"children": [
+						{
+							"pin": "then",
+							"title": "Set Flashlight_Battery  : Flashlight_Battery is Clamp (Float)",
+							"children": [
+								{
+									"pin": "then",
+									"title": "Branch  : Condition is float <= float",
+									"children": [
+										{
+											"pin": "then",
+											"title": "Set Visibility\nTarget is Scene Component  : self is Get SpotLight",
+											"children": [
+												{
+													"pin": "then",
+													"title": "Set Intensity\nTarget is Light Component  : self is Get SpotLight",
+													"children": []
+												}
+											]
+										},
+										{
+											"pin": "else",
+											"title": "Branch  : Condition is float <= float",
+											"children": [
+												{
+													"pin": "then",
+													"title": "Flip Flop",
+													"children": [
+														{
+															"pin": "A",
+															"title": "Delay  : Duration is Random Float in Range",
+															"children": [
+																{
+																	"pin": "then",
+																	"title": "Set Intensity\nTarget is Light Component  : self is Get SpotLight, NewIntensity is FInterp To",
+																	"children": []
+																}
+															]
+														},
+														{
+															"pin": "B",
+															"title": "Delay  : Duration is Random Float in Range",
+															"children": [
+																{
+																	"pin": "then",
+																	"title": "Set Intensity\nTarget is Light Component  : self is Get SpotLight, NewIntensity is FInterp To",
+																	"children": []
+																}
+															]
+														}
+													]
+												},
+												{
+													"pin": "else",
+													"title": "Set Intensity\nTarget is Light Component  : self is Get SpotLight",
+													"children": []
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"title": "Event Start_Game\nFrom BPI Character",
+			"children": [
+				{
+					"pin": "then"
+				}
+			]
+		},
+		{
+			"title": "Event Possessed",
+			"children": [
+				{
+					"pin": "then",
+					"title": "Setup Input\nTarget is BP Horror Character",
+					"children": []
+				}
+			]
+		}
+	]
+}
